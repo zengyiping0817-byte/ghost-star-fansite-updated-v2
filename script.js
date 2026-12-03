@@ -846,10 +846,15 @@ const SPECIAL_MEMORY_GROUPS = [
   {
     groupTitle: "🏛️ 特殊记忆存档",
     items: [
-      { title: "宇宙无敌号巡演 广州场（全程）", sub: "一巡广州场 · 2025-03-22", bvid: "BV1CcoUYdE2e" },
-      { title: "宇宙无敌号巡演 深圳收官站（全程）", sub: "一巡深圳场 · 2026-01-31", bvid: "BV1fd6WBYEZY" },
-      { title: "《星辰大海》演唱会版", sub: "特殊记忆 · 待填 BV 号", bvid: "BV1JSSZYbEQi" },
-      { title: "面包摇", sub: "特殊记忆 · 待填 BV 号", bvid: "BV1vHjNzhEFM" }
+      { title: "打开2.0 广州中山纪念堂", sub: "首场个人大型演唱会", bvid: "BV11j411i72K" },
+      { title: "宇宙无敌号巡演 广州站", sub: "一巡广州场 · 2025-03-22", bvid: "BV1CcoUYdE2e" },
+      { title: "宇宙无敌号巡演 成都站", sub: "一巡成都场 · 2025-05-24", bvid: "BV1dUjkzqEUj" },
+      { title: "宇宙无敌号巡演 上海站", sub: "一巡上海场 · 2025-07-26", bvid: "BV1L48qzsESK" },
+      { title: "宇宙无敌号巡演 宁波站", sub: "一巡宁波场 · 2025-08-23", bvid: "BV1pca3zPECZ" },
+      { title: "宇宙无敌号巡演 天津站", sub: "一巡天津场 · 2025-12-20", bvid: "BV1hNq1BTEG8" },
+      { title: "宇宙无敌号巡演 深圳收官站", sub: "一巡深圳场 · 2026-01-31", bvid: "BV1fd6WBYEZY" },
+      { title: "《星辰大海》演唱会版", sub: "特殊记忆", bvid: "BV1JSSZYbEQi" },
+      { title: "面包摇", sub: "特殊记忆", bvid: "BV1vHjNzhEFM" }
     ]
   }
 ];
