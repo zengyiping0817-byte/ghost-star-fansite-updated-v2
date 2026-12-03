@@ -847,7 +847,7 @@ const SPECIAL_MEMORY_GROUPS = [
     groupTitle: "🏛️ 特殊记忆存档",
     items: [
       { title: "打开2.0 广州中山纪念堂", sub: "首场个人大型演唱会", bvid: "BV11j411i72K" },
-      { title: "宇宙无敌号巡演 广州站", sub: "一巡广州场 · 2025-03-22", bvid: "BV1CcoUYdE2e" },
+      { title: "宇宙无敌号巡演 广州站", sub: "一巡广州场 · 2025-03-22", bvid: "BV1g2oiYqEiM" },
       { title: "宇宙无敌号巡演 成都站", sub: "一巡成都场 · 2025-05-24", bvid: "BV1dUjkzqEUj" },
       { title: "宇宙无敌号巡演 上海站", sub: "一巡上海场 · 2025-07-26", bvid: "BV1L48qzsESK" },
       { title: "宇宙无敌号巡演 宁波站", sub: "一巡宁波场 · 2025-08-23", bvid: "BV1pca3zPECZ" },
