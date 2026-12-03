@@ -1,0 +1,41 @@
+/* 独立栏目页补充样式与右下角悬浮音乐播放器 */
+.section {
+  display: block;
+}
+
+.floating-music-widget {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 900;
+  width: min(360px, calc(100vw - 32px));
+  padding: 12px 14px;
+  border-radius: 20px;
+  box-shadow: 0 14px 36px rgba(24, 12, 22, 0.22);
+}
+
+.floating-music-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.floating-music-widget .track-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.floating-music-widget .track-title,
+.floating-music-widget .track-artist {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 640px) {
+  .floating-music-widget {
+    right: 16px;
+    bottom: 16px;
+    width: calc(100vw - 32px);
+  }
+}
