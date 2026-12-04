@@ -853,6 +853,7 @@ const SPECIAL_MEMORY_GROUPS = [
       { title: "宇宙无敌号巡演 宁波站", sub: "一巡宁波场 · 2025-08-23", bvid: "BV1pca3zPECZ" },
       { title: "宇宙无敌号巡演 天津站", sub: "一巡天津场 · 2025-12-20", bvid: "BV1hNq1BTEG8" },
       { title: "宇宙无敌号巡演 深圳收官站", sub: "一巡深圳场 · 2026-01-31", bvid: "BV1fd6WBYEZY" },
+      { title: "澳门「星辰Starlight」美高梅音乐会", sub: "美高梅百宝箱 · 2026-06-20", bvid: "BV1fe7J6aEK2" },
       { title: "《星辰大海》演唱会版", sub: "特殊记忆", bvid: "BV1JSSZYbEQi" },
       { title: "面包摇", sub: "特殊记忆", bvid: "BV1vHjNzhEFM" }
     ]
