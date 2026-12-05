@@ -1142,3 +1142,85 @@ body {
   font-size: 0.8rem;
   color: var(--text-sub);
 }
+
+.about-box {
+  background: rgba(255, 246, 250, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 24px rgba(236, 72, 153, 0.06);
+  border-radius: 20px;
+  padding: 22px 26px;
+}
+
+.about-intro {
+  margin: 0 0 14px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.about-tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #db2777;
+  background: rgba(252, 231, 243, 0.85);
+  border: 1px solid rgba(244, 114, 182, 0.25);
+}
+
+.about-list {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.85;
+  color: #374151;
+}
+
+.about-list li + li {
+  margin-top: 6px;
+}
+
+/* 拉大区块上下间距，以及「技术栈」标题与上下卡片之间的留白 */
+.section + .section {
+  margin-top: 44px;
+}
+
+.section .section-header {
+  margin-bottom: 18px;
+}
+
+.section .glass-card {
+  margin-bottom: 24px;
+}
+
+/* 让卡片内的简介、标签容器与列表左边缘完全对齐 */
+.glass-card .card-intro,
+.glass-card .stack-tags,
+.glass-card .card-list {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* 列表使用 inside 让圆点与上方文字、标签齐平 */
+.glass-card .card-list {
+  list-style-position: inside;
+}
+
+/* 加大卡片左右与上下内边距，避免文字太靠边 */
+.section .glass-card {
+  padding: 24px 32px !important;
+}
+
+/* 移动端屏幕较小，适当收一点左右内边距 */
+@media (max-width: 768px) {
+  .section .glass-card {
+    padding: 20px 22px !important;
+  }
+}
