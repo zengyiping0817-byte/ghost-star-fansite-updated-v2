@@ -163,6 +163,7 @@ function initPhotoNineLightbox() {
 
 function initBigLyricVaultPlayer() {
   const items = Array.from(document.querySelectorAll("#staticSongOl .static-song-item"));
+  const songCount = items.length;
   const audio = document.getElementById("vaultAudio");
   const coverImg = document.getElementById("bigPlayerCover");
   const titleEl = document.getElementById("bigPlayerTitle");
@@ -323,7 +324,7 @@ function initBigLyricVaultPlayer() {
   if (listToggleBtn && songOl) {
     listToggleBtn.addEventListener("click", () => {
       const collapsed = songOl.classList.toggle("collapsed");
-      listToggleBtn.textContent = collapsed ? "展开 126 首列表" : "收起 126 首列表";
+      listToggleBtn.textContent = `${collapsed ? "展开" : "收起"} ${songCount} 首列表`;
       listToggleBtn.setAttribute("aria-expanded", String(!collapsed));
     });
   }
